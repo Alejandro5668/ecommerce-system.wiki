@@ -8,7 +8,7 @@ El primer caso de aplicación fue una joyería local, Ceyrus Joyería, dedicada 
 Con este proyecto busco demostrar cómo una experiencia de usuario optimizada puede transformar la manera en que los clientes interactúan con una marca, llevando la tienda literalmente a la palma de sus manos. La meta es ofrecer una plataforma funcional, atractiva y fácil de usar que potencie el crecimiento de los negocios locales en el entorno digital.
 
 ## Tecnologias Utilizadas
-### Front edn (Diseño de la plataforma web)
+### Front end (Diseño de la plataforma web)
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Angular_full_color_logo.svg/2048px-Angular_full_color_logo.svg.png" width="80"/>
@@ -16,7 +16,7 @@ Con este proyecto busco demostrar cómo una experiencia de usuario optimizada pu
   <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" width="80"/>
 </p>
 
-### Back edn (Logica de la plataforma en el apartado del servidor)
+### Back end (Logica de la plataforma en el apartado del servidor)
 
 <p align="center">
      <img src="https://www.svgrepo.com/show/303388/java-4-logo.svg" width="80"/>
